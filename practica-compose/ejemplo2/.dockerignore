@@ -1,0 +1,7 @@
+.venv
+.env
+Dockerfile
+compose.yaml
+.dockerignore
+nginx.conf
+__pycache__/
